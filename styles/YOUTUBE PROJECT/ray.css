@@ -1,0 +1,32 @@
+
+ .Add-to-cart {
+  background-color: rgb(255, 216, 20);
+  color: black;
+  border: none;
+  height: 36px;
+  width: 100px;
+  border-radius: 18px;
+  cursor: pointer;
+  margin-right: 8px;
+  }
+  
+  .Buy-now {
+  background-color: rgb(255, 164, 28);
+  color: black;
+  border: none;
+  height: 36px;
+  width: 100px;
+  border-radius: 18px;
+  cursor: pointer;
+  }
+  
+  .dollars {
+    color: rgb(0, 118, 0);
+    font-weight: bolder;
+  }
+  
+  .Nike {
+    color: black;
+    font-weight: bolder;
+    font-size: 36px;
+  }
